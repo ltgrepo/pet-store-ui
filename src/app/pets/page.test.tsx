@@ -1,5 +1,6 @@
 import { render, screen, fireEvent } from "@testing-library/react";
-import PetsPage from "@/src/app/pets/PetsPage";
+import Page from "@/src/app/pets/page";
+import PetsPage from "@/src/app/pets/page";
 
 
 describe("/pets - empty state", () => {
